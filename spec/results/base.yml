@@ -689,6 +689,7 @@ instance_groups:
             host: log-cache.service.cf.internal
             port: 8080
             server_name: log_cache
+            use_log_cache: true
           scaling_engine:
             ca_cert: <!{credhub}:scalingengine_client_cert.ca!>
             client_cert: <!{credhub}:scalingengine_client_cert.certificate!>
@@ -810,6 +811,9 @@ instance_groups:
               ca_cert: <!{credhub}:metricsforwarder_autoscaler_metricsforwarder_loggregator_tls.ca!>
               cert: <!{credhub}:metricsforwarder_autoscaler_metricsforwarder_loggregator_tls.certificate!>
               key: <!{credhub}:metricsforwarder_autoscaler_metricsforwarder_loggregator_tls.private_key!>
+          metricshandler:
+            tls:
+              ca_cert: <!{credhub}:diego_instance_identity_ca.certificate!>
           server:
             port: 6201
         policy_db:
@@ -932,7 +936,7 @@ instance_groups:
           port: 6201
           registration_interval: 20s
           tags:
-            component: autoscaler_metrics_forwarder
+            component: autoscaler_metrics_forwarder_mtls
           uris:
           - autoscalermetrics-mtls.((system_domain))
         - name: autoscaler_metricsforwarder_health

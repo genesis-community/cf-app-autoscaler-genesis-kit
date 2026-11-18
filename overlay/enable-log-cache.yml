@@ -11,6 +11,6 @@ instance_groups:
             host:          ((logcache_domain))
             port:          8080
             server_name:   log_cache
-            ca_cert:       (( concat "((" meta.cf.credhub_path "log_cache.ca))" ))
-            client_cert:   (( concat "((" meta.cf.credhub_path "log_cache.certificate))" ))
-            client_key:    (( concat "((" meta.cf.credhub_path "log_cache.private_key))" ))
+            ca_cert:       ((metricscollector_ca_cert))
+            client_cert:   ((metricscollector_client_cert))
+            client_key:    ((metricscollector_client_key))

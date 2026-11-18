@@ -304,7 +304,7 @@ sub add_base_manifest_files {
 # process_cf_compatibility_files - Add CF version-specific compatibility files {{{
 sub process_cf_compatibility_files {
 	my ($self) = @_;
-	my $cf_kit_version = $self->{_cf_exodus}{kit_version} // '0.0.0';
+	my $cf_kit_version = $self->{_cf_info}{kit_version} // '0.0.0';
 
 	# all cf deployments should only use nats-tls now.
 	$self->add_files("overlay/enable-nats-tls.yml");
@@ -316,10 +316,10 @@ sub process_cf_compatibility_files {
 	) if (new_enough($cf_kit_version, "2.3.0"));
 
 	# Add compatible releases from the CF deployment (if provided)
-	if (exists($self->{_cf_exodus}{releases})) {
+	if (exists($self->{_cf_info}{releases})) {
 		my $releases = JSON::PP
 			->new->utf8(1)->allow_nonref(1)->allow_bignum(1)->allow_singlequote(1)
-			->decode($self->{_cf_exodus}{releases});
+			->decode($self->{_cf_info}{releases});
 		save_to_yaml_file({releases => $releases}, $self->kit->path(
 			"overlay/cf-releases.dynamic.yml"
 		));
