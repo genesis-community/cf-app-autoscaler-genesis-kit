@@ -51,9 +51,22 @@
 - type: remove
   path: /instance_groups/name=apiserver
 
-
 ## METRICSFORWARDER - remove metricsforwarder
 - type: remove
   path: /instance_groups/name=metricsforwarder
 
+## EVENTGENERATOR - remove eventgenerator
+- type: remove
+  path: /instance_groups/name=eventgenerator
 
+## OPERATOR - remove operator
+- type: remove
+  path: /instance_groups/name=operator
+
+## ScalingEngine - remove scalingengine
+- type: remove
+  path: /instance_groups/name=scalingengine
+
+## SCHEDULER - remove scheduler
+- type: remove
+  path: /instance_groups/name=scheduler
