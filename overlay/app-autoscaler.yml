@@ -911,11 +911,12 @@ instance_groups:
   stemcell: default
   vm_type: minimal
 meta:
-  # Based on the 15.13.1 template.  The password variables keep length 128
-  # on purpose: upstream cut them to 64, but a changed length makes BOSH
-  # regenerate the CredHub password (converge mode), which would replace
-  # the broker and client credentials of every deployed environment.
-  overlay_version: 15.13.1
+  # Based on the 15.13.1 template, which 15.13.2 ships unchanged.  The
+  # password variables keep length 128 on purpose: upstream cut them to 64,
+  # but a changed length makes BOSH regenerate the CredHub password
+  # (converge mode), which would replace the broker and client credentials
+  # of every deployed environment.
+  overlay_version: 15.13.2
   public_subdomain: (( grab params.public_subdomain || "autoscaler" ))
 name: ((deployment_name))
 releases:

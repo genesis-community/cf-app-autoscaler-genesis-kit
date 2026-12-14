@@ -80,8 +80,8 @@ addons:
     release: bpm
   name: bpm
 exodus:
-  app-autoscaler-release-date: 2026-Aug-06 12:50:51 UTC
-  app-autoscaler-release-version: 15.13.1
+  app-autoscaler-release-date: 2026-Dec-14 21:16:50 UTC
+  app-autoscaler-release-version: 15.13.2
   autoscaler_api_domain: autoscaler.sys.test.cf.domain
   autoscaler_metrics_domain: autoscalermetrics.sys.test.cf.domain
   autoscaler_metrics_mtls_domain: autoscalermetrics-mtls.sys.test.cf.domain
@@ -832,9 +832,9 @@ instance_groups:
 name: external-db-cf-app-autoscaler
 releases:
 - name: app-autoscaler
-  sha1: sha256:276e18f989c225f5c2c1cdcd0d3472952255e610b9d01f0d17798865ceaea748
-  url: https://github.com/fivetwenty-io/app-autoscaler-release/releases/download/v15.13.1/app-autoscaler-v15.13.1.tgz
-  version: 15.13.1
+  sha1: sha256:055d9e1c64d53cfb54ccb55bc66d50e330e68063ed0f8c776f71d37505946dd8
+  url: https://github.com/fivetwenty-io/app-autoscaler-release/releases/download/v15.13.2/app-autoscaler-v15.13.2.tgz
+  version: 15.13.2
 - name: postgres
   sha1: sha256:75ceb40c970c54a922768d499bee9102d7a2ae2f88e269cefecba2f1c195e70b
   url: https://bosh.io/d/github.com/cloudfoundry/postgres-release?v=48

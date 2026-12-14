@@ -1,9 +1,9 @@
 ---
 releases:
 - name:    "app-autoscaler"
-  version: "15.13.1"
-  url:     "https://github.com/fivetwenty-io/app-autoscaler-release/releases/download/v15.13.1/app-autoscaler-v15.13.1.tgz"
-  sha1:    "sha256:276e18f989c225f5c2c1cdcd0d3472952255e610b9d01f0d17798865ceaea748"
+  version: "15.13.2"
+  url:     "https://github.com/fivetwenty-io/app-autoscaler-release/releases/download/v15.13.2/app-autoscaler-v15.13.2.tgz"
+  sha1:    "sha256:055d9e1c64d53cfb54ccb55bc66d50e330e68063ed0f8c776f71d37505946dd8"
 
 - name:    "routing"
   version: "0.343.0"
