@@ -1,4 +1,4 @@
-package Genesis::Hook::Addon::CFAppAutoscaler::SetupCFPlugin v5.1.1;
+package Genesis::Hook::Addon::CFAppAutoscaler::SetupCFPlugin v6.0.0;
 
 use v5.20;
 use warnings;

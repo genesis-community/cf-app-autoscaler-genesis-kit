@@ -1,4 +1,4 @@
-package Genesis::Hook::CloudConfig::CFAppAutoscaler v5.1.1;
+package Genesis::Hook::CloudConfig::CFAppAutoscaler v6.0.0;
 
 use strict;
 use warnings;

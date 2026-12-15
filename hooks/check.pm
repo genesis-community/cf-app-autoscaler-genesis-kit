@@ -1,4 +1,4 @@
-package Genesis::Hook::Check::CFAppAutoscaler v5.1.1;
+package Genesis::Hook::Check::CFAppAutoscaler v6.0.0;
 
 use v5.20;
 use warnings;

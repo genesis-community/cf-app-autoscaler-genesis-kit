@@ -1,5 +1,5 @@
 #!/usr/bin/env perl
-package Genesis::Hook::Blueprint::CFAppAutoscaler v5.1.1;
+package Genesis::Hook::Blueprint::CFAppAutoscaler v6.0.0;
 
 use v5.20;
 use warnings;
